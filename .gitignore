@@ -1,0 +1,16 @@
+# Binarios
+cucarachas
+*.exe
+*.o
+
+# Librerías locales
+raylib/
+
+# Archivos de guardado del juego
+highscores.txt
+
+# Configuraciones de editor
+.vscode/
+
+# Carpetas personales
+Reporte y txt del juego/
